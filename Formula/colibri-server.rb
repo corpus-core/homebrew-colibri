@@ -5,8 +5,8 @@
 class ColibriServer < Formula
   desc "Trustless stateless-client for Ethereum and L1/L2 networks"
   homepage "https://corpuscore.tech/"
-  url "https://github.com/corpus-core/colibri-stateless/archive/refs/tags/v3.2.3.tar.gz"
-  sha256 "7864ab812cbad11e78565d949fa9ed6176d1e9ad871b3aec1aaabaa9c956e740"  # Generate with: shasum -a 256 <tarball>
+  url "https://github.com/corpus-core/colibri-stateless/archive/refs/tags/v3.2.4.tar.gz"
+  sha256 "bcdc801a4e4cb15c0ebf2e6f25903831c924ca24931a8982fb1a19d864ae0c8f"  # Generate with: shasum -a 256 <tarball>
   license "MIT"
   
   head "https://github.com/corpus-core/colibri-stateless.git", branch: "main"
